@@ -1,0 +1,93 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background-color: rgb(44, 42, 78);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Roboto", sans-serif;
+}
+
+.osnova {
+    background-color: white;
+    border: 1px solid white;
+    width: 725px;
+    height: 510px;
+    border-radius: 30px;
+
+    display: flex;
+    
+}
+
+.zhazular {
+    width: 350px;
+    margin-left: 10px;
+    margin-top: 15px;
+    
+}
+
+.takyryp {
+    font-size: 45px;
+    margin: 50px 20px 25px 20px;
+    font-weight: 600;
+    color: rgb(44, 42, 78);
+}
+
+.soilem-1 {
+    font-size: 13px;
+    margin: 20px;
+}
+
+.list1 {
+    margin-top: 30px;
+}
+
+.list li {
+    display: flex;
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+.list img {
+    width: 15px;
+}
+
+.g {
+    font-size: 13px;
+    margin-left: 10px ;
+}
+
+.soilem-2 {
+    margin: 33px 20px 0;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.poshta {
+    border: 1px solid rgb(44, 42, 78);
+    margin: 7px 18px;
+    width: 295px;
+    height: 40px;
+    padding: 18px;
+    border-radius: 7px;
+}
+
+.button {
+    border: 1px solid rgb(44, 42, 78);;
+    margin: 12px 18px;
+    width: 295px;
+    height: 40px;
+    border-radius: 7px;
+    background-color: rgb(44, 42, 78);
+    color: white;
+}
+
+.suret {
+    width: 325px;
+    margin-left: 20px;
+}
